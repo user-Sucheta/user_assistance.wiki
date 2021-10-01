@@ -1,6 +1,6 @@
 # Learning to create Document
 
-## Table of Content
+## Table of Contents
 1.[Create Table](#Create-Table)
 
 2.[Create Link](#Create-Link)
